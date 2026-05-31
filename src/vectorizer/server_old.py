@@ -25,7 +25,7 @@ class GracefulKiller:
         self.__event.wait()
 
 
-def serve2(listen_port: int, num_workers: int, model: str):
+def serve_old(listen_port: int, num_workers: int, model: str):
     logger.info('starting server', extra={'type': 'info'})
 
     killer = GracefulKiller()

@@ -1,0 +1,22 @@
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: ViT-B-16", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: ViT-B-16", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: VIT-B-16", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: VIT-B-16$lation400m_e31", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: ViT-B-16$laion400m_e31", "type": "info"}
+{"message": "model loaded", "type": "info"}
+{"message": "Using device: cuda", "type": "info"}
+{"message": "started server on [::]:50051", "type": "info"}
+{"message": "stopping server", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: ViT-B-16", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: ViT-B-16$laion400m_e31", "type": "info"}
+{"message": "model loaded", "type": "info"}
+{"message": "Using device: cuda", "type": "info"}
+{"message": "started server on [::]:50051", "type": "info"}
+{"message": "stopping server", "type": "info"}

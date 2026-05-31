@@ -23,13 +23,13 @@ The server loads a CLIP model (e.g. ViT-B-16, ViT-bigG-14) and exposes two RPCs 
 ### 1. Install
 
 ```bash
-pip install -e src/
+uv/_ pip install -e src/
 ```
 
 ### 2. Run the server
 
 ```bash
-vectorizer run -p 50051 -w 4 -m "ViT-B-16$laion400m_e31"
+vectorizer run -p 50051 -w 4 -m 'ViT-B-16$laion400m_e31'
 ```
 
 Or with a config file:
@@ -152,7 +152,7 @@ src/
 │   ├── __init__.py
 │   ├── cmd.py                  # CLI entrypoint
 │   ├── server.py               # Server bootstrap (Config object)
-│   ├── server2.py              # Server bootstrap (raw arguments)
+│   ├── server_old.py              # Server bootstrap (raw arguments)
 │   ├── api/v1/
 │   │   ├── vectorizer.proto    # Proto definition
 │   │   ├── vectorizer_pb2.py   # Generated protobuf code
