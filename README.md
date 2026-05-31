@@ -14,7 +14,7 @@ A gRPC inference server that embeds text and images into fixed-dimensional vecto
 
 The server loads a CLIP model (e.g. ViT-B-16, ViT-bigG-14) and exposes two RPCs — one for text, one for image — each returning normalized 512–1280‑dimensional embedding vectors.
 
-![Architecture](assets/Vectorizer.jpg)
+![Architecture](assets/Vectorizer.png)
 
 ---
 
