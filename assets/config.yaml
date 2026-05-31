@@ -1,0 +1,9 @@
+config_file:
+  assets/config.yaml
+
+vectorizer:
+  model : 'ViT-B-16$laion400m_e31'
+
+grpc:
+  listen_port: 50051
+  num_workers: 4

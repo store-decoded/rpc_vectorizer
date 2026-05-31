@@ -1,0 +1,35 @@
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: xlm-roberta-large-ViT-H-14$frozen_laion5b_s13b_b90k", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: ViT-bigG-14$laion2b_s39b_b160k", "type": "info"}
+{"message": "model loaded", "type": "info"}
+{"message": "Using device: cuda", "type": "info"}
+{"message": "started server on [::]:50051", "type": "info"}
+{"message": "stopping server", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: CLIP-ViT-H-14$frozen-xlm-roberta-large-laion5B-s13B-b90k", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: ViT-H-14$frozen-xlm-roberta-large-laion5B-s13B-b90k", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: xlm-roberta-large-ViT-H-14$frozen_laion5b_s13b_b90k", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: ViT-B-16$webli", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: ViT-B-16$laion400m_e31", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: ViT-B-16$laion400m_e31", "type": "info"}
+{"message": "model loaded", "type": "info"}
+{"message": "Using device: cpu", "type": "info"}
+{"message": "started server on [::]:50051", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: ViT-B-16$laion400m_e31", "type": "info"}
+{"message": "model loaded", "type": "info"}
+{"message": "Using device: cuda", "type": "info"}
+{"message": "started server on [::]:50051", "type": "info"}
+{"message": "stopping server", "type": "info"}
+{"message": "starting server", "type": "info"}
+{"message": "loading the model: ViT-B-16$laion400m_e31", "type": "info"}
+{"message": "model loaded", "type": "info"}
+{"message": "Using device: cuda", "type": "info"}
+{"message": "started server on [::]:50051", "type": "info"}
+{"message": "stopping server", "type": "info"}

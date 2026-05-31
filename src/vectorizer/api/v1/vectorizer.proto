@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+package vectorizer;
+
+message Text {
+  string text = 1;
+}
+
+message Image {
+  bytes image = 1;
+}
+
+message Vector {
+  repeated float vector = 1;
+}
+
+message TextList {
+  repeated string texts = 1;
+}
+
+message ImageList {
+  repeated Image images = 1;
+}
+
+message VectorList {
+  repeated Vector vectors = 1;
+}
+
+service Vectorizer {
+  rpc BulkVectorizeText (TextList) returns (VectorList) {}
+
+  rpc BulkVectorizeImage (ImageList) returns (VectorList) {}
+}

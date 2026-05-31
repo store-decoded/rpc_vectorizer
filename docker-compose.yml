@@ -1,0 +1,23 @@
+version: '3.5'
+
+services:
+  open-clip-big-g:
+    container_name: open-clip-big-g
+    hostname: open-clip-big-g
+    image: bigg_model:vectorizer
+    build:
+      context: src
+      args:
+        VERSION: 0.1.0
+    ports:
+      - "5563:50051"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              capabilities:
+                 - gpu
+    volumes:
+      - ./open-clip-config.yml:/etc/img2vec/config.yml:ro
+      - /home/ci/.cache/huggingface:/root/.cache/huggingface

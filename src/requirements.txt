@@ -1,0 +1,7 @@
+grpcio-tools
+PyYAML
+numpy
+torch
+transformers
+open_clip_torch
+python-json-logger

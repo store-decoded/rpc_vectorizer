@@ -1,0 +1,2 @@
+vectorizer:
+  model: ViT-bigG-14$laion2b_s39b_b160k
